@@ -308,12 +308,6 @@ results_df = results_df.sort_values(
     ascending=False
 )
 
-print("\n===== TOP 20 =====\n")
-
-print(
-    results_df.head(20)
-)
-
 results_df.to_csv(
     "grid_search_results.csv",
     index=False
@@ -322,3 +316,9 @@ results_df.to_csv(
 print(
     "\nSaved grid_search_results.csv"
 )
+
+for row in results_df.head(20).to_dict("records"):
+
+    print(row)
+
+    
