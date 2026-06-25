@@ -1,6 +1,6 @@
 import pandas as pd
 
-df = pd.read_csv("data/btcusdt_500.csv")
+df = pd.read_csv("data/btcusdt_50000.csv")
 
 last_3 = df.tail(3)
 

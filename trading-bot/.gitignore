@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+venv/
+.venv/
+
+# Environment/config secrets
+.env
+.env.*
+
+# Data and model artifacts
+data/*.csv
+models/*.json
+logs/*
+!logs/.gitkeep
+
+# OS/editor
+.DS_Store
+.idea/
+.vscode/

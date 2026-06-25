@@ -1,6 +1,6 @@
 import pandas as pd
 
-df = pd.read_csv("data/btcusdt_5000.csv")
+df = pd.read_csv("data/btcusdt_50000.csv")
 
 df["ema_20"] = (
     df["close"]

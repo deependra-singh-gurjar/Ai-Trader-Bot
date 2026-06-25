@@ -1,7 +1,7 @@
 import pandas as pd
 
 # Load data
-df = pd.read_csv("data/btcusdt_500.csv")
+df = pd.read_csv("data/btcusdt_50000.csv")
 
 # Indicators
 df["ema_20"] = (
